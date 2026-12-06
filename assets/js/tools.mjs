@@ -126,7 +126,8 @@ export function initTool(id) {
     resultBox.innerHTML = `<div class="rc">${ICON.check}</div><h3>${title}</h3>`
       + (meta ? `<div class="meta">${meta}</div>` : '')
       + (extraHTML || '')
-      + '<div class="btnrow"></div>';
+      + '<div class="btnrow"></div>'
+      + (window.unpassApp ? window.unpassApp.card() : '');
     const row = $('.btnrow', resultBox);
     actions.forEach((a) => {
       const b = el('button', 'btn' + (a.sec ? ' sec' : ''), `${ICON.dl}${a.label}`);

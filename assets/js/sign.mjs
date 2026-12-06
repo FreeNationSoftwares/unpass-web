@@ -176,7 +176,7 @@ export function initSign() {
       const pages = $('#allpages').checked ? Array.from({ length: st.count }, (_, i) => i) : [st.page - 1];
       const out = await E.signPdf(st.bytes, st.png, pages, { ...st.box, aspect: st.aspect });
       const name = E.stem(st.file.name) + '_signed.pdf';
-      resultBox.innerHTML = `<div class="rc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>PDF signed!</h3><div class="meta">${pages.length > 1 ? pages.length + ' pages' : 'Page ' + st.page} · ${E.fmtSize(out.length)}</div><div class="btnrow"><button class="btn">Download PDF</button></div>`;
+      resultBox.innerHTML = `<div class="rc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>PDF signed!</h3><div class="meta">${pages.length > 1 ? pages.length + ' pages' : 'Page ' + st.page} · ${E.fmtSize(out.length)}</div><div class="btnrow"><button class="btn">Download PDF</button></div>${window.unpassApp ? window.unpassApp.card() : ''}`;
       resultBox.querySelector('button').onclick = () => E.download(out, name);
       resultBox.style.display = 'block';
       resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

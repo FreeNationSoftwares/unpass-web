@@ -274,3 +274,17 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;fon
 .hero .herocta{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:22px auto 0;padding:0 16px;text-align:center}
 .privacy svg{flex:none}
 #guarantee{scroll-margin-top:80px}
+/* Android: get-the-app bar + result card */
+.appbar{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:60}
+.appbar .x{border:0;background:none;font-size:22px;line-height:1;color:var(--sub);padding:0 4px;cursor:pointer}
+.appbar img{border-radius:10px;flex:none}
+.appbar span{flex:1;display:flex;flex-direction:column;line-height:1.25}
+.appbar b{font-size:14px;color:var(--ink)}
+.appbar small{font-size:12px;color:var(--sub)}
+.appbar a{background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:8px 16px;border-radius:99px;text-decoration:none}
+.appcard{display:flex;align-items:center;gap:12px;margin:16px auto 0;max-width:420px;padding:12px 14px;border:2px solid var(--teal);border-radius:16px;background:var(--teal-l);text-decoration:none;text-align:left}
+.appcard img{border-radius:12px;flex:none}
+.appcard span{flex:1;display:flex;flex-direction:column}
+.appcard b{color:var(--ink);font-size:15px}
+.appcard small{color:var(--sub);font-size:12.5px}
+.appcard em{font-style:normal;background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:99px}

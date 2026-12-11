@@ -1,5 +1,6 @@
 /* Unpass web — teal brand, clean iLovePDF-style layout */
 :root{
+  color-scheme:light;
   --teal:#0E9F8E; --teal-d:#0b7d70; --teal-l:#e7f6f3;
   --ink:#14302c; --sub:#5b726c; --line:#dce4e2; --card:#ffffff; --bg:#f4f8f7;
   --red:#eb5757; --green:#27ae60; --radius:16px; --maxw:1080px;
@@ -33,7 +34,8 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);
   .nav .navlinks{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;
     border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 14px}
   .nav .navlinks.open{display:flex}
-  .nav a.navlink{padding:12px 6px;border-bottom:1px solid var(--line)}
+  .nav a.navlink{padding:12px 6px;border-bottom:1px solid var(--line);border-radius:0}
+  .nav .navlinks .navcta{justify-content:center;margin-top:10px;padding:11px 13px}
   .menu-btn{display:block}
 }
 
@@ -145,12 +147,13 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);
 .playbtn svg{width:24px;height:24px;flex:none}
 .playbtn small{display:block;font-size:10px;font-weight:500;opacity:.8;line-height:1}
 .playbtn b{font-size:16px;line-height:1.1}
+.playbtn span,.playbtn small,.playbtn b{color:#fff}
 @media(max-width:520px){.appcard{flex-direction:column;text-align:center}.appcard .apptext{min-width:0}}
 
 /* compact app CTA (tool pages) */
 .appcta{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;
   background:var(--teal-l);border:1px solid #bfe6df;border-radius:14px;padding:14px 16px;margin:22px 0 0}
-.appcta span{font-size:14px;font-weight:600;color:var(--teal-d)}
+.appcta>span{font-size:14px;font-weight:600;color:var(--teal-d)}
 
 /* exam quick-link chips — compact pills */
 .examchips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 32px}
@@ -197,7 +200,8 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);
 
 /* footer */
 footer.site{background:#0d231f;color:#c7d6d2;margin-top:30px}
-footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:26px;padding:40px 0 26px}
+footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px;padding:40px 0 26px}
+footer.site .fabout{font-size:14px;max-width:320px}
 footer.site h4{color:#fff;font-size:14px;margin:0 0 12px;text-transform:uppercase;letter-spacing:.05em}
 footer.site a{color:#c7d6d2;display:block;font-size:14px;margin-bottom:8px}
 footer.site a:hover{color:#fff}
@@ -205,7 +209,7 @@ footer.site .fbrand{display:flex;align-items:center;gap:10px;font-weight:800;fon
 footer.site .fbrand .logo{width:32px;height:32px;border-radius:8px;background:var(--teal);display:grid;place-items:center}
 footer.site .fbrand .logo svg{width:19px;height:19px}
 footer.site .legal{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;font-size:13px;color:#8fa6a1;text-align:center}
-@media(max-width:720px){footer.site .cols{grid-template-columns:1fr 1fr;gap:20px}}
+@media(max-width:720px){footer.site .cols{grid-template-columns:1fr 1fr;gap:20px}footer.site .cols>div:first-child{grid-column:1/-1}}
 
 /* ad slots — collapse to nothing until a real ad loads (no empty grey box) */
 .adslot{max-width:var(--maxw);margin:0 auto;padding:0 20px}
@@ -254,7 +258,7 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;fon
 .sizerow input{flex:1;accent-color:var(--teal)}
 .btn svg{width:18px;height:18px;flex:none}
 /* Privacy guarantee */
-.guarantee{display:flex;gap:22px;align-items:flex-start;background:linear-gradient(135deg,#0E9F8E,#0B6E63);color:#fff;border-radius:22px;padding:26px;margin-top:6px;margin-bottom:30px;max-width:1100px}
+.guarantee{display:flex;gap:22px;align-items:flex-start;background:linear-gradient(135deg,#0E9F8E,#0B6E63);color:#fff;border-radius:22px;padding:26px;margin-top:6px;margin-bottom:30px;max-width:calc(var(--maxw) - 40px)}
 .guarantee .gbadge{flex:none;width:64px;height:64px;border-radius:18px;background:rgba(255,255,255,.16);display:grid;place-items:center}
 .guarantee .gbadge svg{width:36px;height:36px}
 .guarantee h2{margin:0 0 6px;font-size:24px;color:#fff}
@@ -266,7 +270,7 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;fon
 .gck{flex:none;width:24px;height:24px;border-radius:50%;background:#FFD54A;color:#14211F;display:grid;place-items:center;margin-top:1px}
 .gck svg{width:14px;height:14px}
 .glink{color:#fff;font-weight:700;text-decoration:underline}
-@media(max-width:640px){.guarantee{flex-direction:column;padding:20px;gap:12px;margin-left:16px;margin-right:16px}.glist{grid-template-columns:1fr}}
+@media(max-width:640px){.guarantee{flex-direction:column;padding:20px;gap:12px;margin-left:20px;margin-right:20px}.glist{grid-template-columns:1fr}}
 .gbox{background:#e7f6f3;border:2px solid #0E9F8E;border-radius:16px;padding:18px 20px;margin:16px 0 24px}
 .privacy b{color:var(--ink)}
 .privacy a{color:var(--teal-d);font-weight:700}
@@ -282,9 +286,10 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;fon
 .appbar b{font-size:14px;color:var(--ink)}
 .appbar small{font-size:12px;color:var(--sub)}
 .appbar a{background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:8px 16px;border-radius:99px;text-decoration:none}
-.appcard{display:flex;align-items:center;gap:12px;margin:16px auto 0;max-width:420px;padding:12px 14px;border:2px solid var(--teal);border-radius:16px;background:var(--teal-l);text-decoration:none;text-align:left}
-.appcard img{border-radius:12px;flex:none}
-.appcard span{flex:1;display:flex;flex-direction:column}
-.appcard b{color:var(--ink);font-size:15px}
-.appcard small{color:var(--sub);font-size:12.5px}
-.appcard em{font-style:normal;background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:99px}
+.appres{display:flex;align-items:center;gap:12px;margin:16px auto 0;max-width:420px;padding:12px 14px;border:2px solid var(--teal);border-radius:16px;background:var(--teal-l);text-decoration:none;text-align:left}
+.appres img{border-radius:12px;flex:none}
+.appres span{flex:1;display:flex;flex-direction:column}
+.appres b{color:var(--ink);font-size:15px}
+.appres small{color:var(--sub);font-size:12.5px}
+.appres em{font-style:normal;background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:99px}
+.appres:hover{text-decoration:none}

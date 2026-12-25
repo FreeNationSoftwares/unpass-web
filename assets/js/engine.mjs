@@ -1,4 +1,4 @@
-// Unpass web engine — all PDF/image work happens in the browser. Nothing is uploaded.
+// PDF Kitchen web engine — all PDF/image work happens in the browser. Nothing is uploaded.
 // The PDF libraries (pdf-lib ~520KB, pdf.js ~512KB) are loaded LAZILY, only when a PDF
 // tool actually runs. Image-only tools (compress/resize/convert) load none of that, so
 // they stay very fast.

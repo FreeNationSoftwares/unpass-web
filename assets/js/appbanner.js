@@ -18,7 +18,7 @@
       if (!isAndroid) return '';
       return '<a class="appres" href="' + link('result') + '" target="_blank" rel="noopener">' +
         '<img src="assets/img/logo-96.webp" alt="" width="44" height="44" onerror="this.style.display=\'none\'">' +
-        '<span><b>Do it in 1 tap next time</b><small>Get the free Unpass app · scanner, sign &amp; more</small></span>' +
+        '<span><b>Do it in 1 tap next time</b><small>Get the free PDF Kitchen app · scanner, sign &amp; more</small></span>' +
         '<em>GET</em></a>';
     }
   };
@@ -32,7 +32,7 @@
     bar.innerHTML =
       '<button class="x" aria-label="Close">×</button>' +
       '<img src="assets/img/logo-96.webp" alt="" width="40" height="40" onerror="this.style.display=\'none\'">' +
-      '<span><b>Unpass app</b><small>Faster · works on your phone · free</small></span>' +
+      '<span><b>PDF Kitchen app</b><small>Faster · works on your phone · free</small></span>' +
       '<a href="' + link('topbar') + '" target="_blank" rel="noopener">GET</a>';
     bar.querySelector('.x').onclick = function () { set('appbar_closed', String(Date.now())); bar.remove(); };
     document.body.prepend(bar);

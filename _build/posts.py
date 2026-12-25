@@ -43,7 +43,7 @@ def build(p):
         {"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": p["desc"],
          "image": f"{DOMAIN}/assets/img/og.png", "datePublished": DATE, "dateModified": DATE,
          "author": {"@type": "Organization", "name": "FreeNation Softwares"},
-         "publisher": {"@type": "Organization", "name": "Unpass", "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/img/favicon-512.png"}},
+         "publisher": {"@type": "Organization", "name": "PDF Kitchen", "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/img/favicon-512.png"}},
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}},
         {"@context": "https://schema.org", "@type": "HowTo", "name": h1, "description": p["desc"],
          "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": f"{n}. {t}"} for i, (n, t) in enumerate(p["steps"])]},
@@ -61,7 +61,7 @@ def build(p):
            f'<div class="tipbox">💡 {esc(p["tip"])}</div>{secs}'
            f'<div class="endcta"><b>Ready?</b> <a href="{p["tool"]}">Use the {esc(p["toolname"])} tool</a> — free, and your file never leaves your device.</div>'
            f'{faq_html(p["faq"])}{related(p)}{appcta()}</article>')
-    page = head(p["title"] + " | Unpass", p["desc"], f, schemas) + header() + art + footer()
+    page = head(p["title"] + " | PDF Kitchen", p["desc"], f, schemas) + header() + art + footer()
     open(f, "w", encoding="utf-8").write(page)
     return f
 

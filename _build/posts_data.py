@@ -18,7 +18,7 @@ dict(
  sections=[("Draw or upload — which looks better?", "<p><b>Drawing</b> is quickest and works well on a phone. <b>Uploading</b> gives the most realistic result: sign on plain white paper with a dark pen, take a well-lit photo and choose <i>Upload photo</i>. Keep <i>Remove white background</i> switched on so only the ink lands on your document — no white box around it.</p>"),
            ("Is a signed PDF valid?", "<p>An image of your handwritten signature is a simple electronic signature. It is widely accepted for everyday paperwork such as rental agreements, offer letters, school and club forms, invoices and consent forms. Some official filings require a certificate-based digital signature instead — if a form specifically asks for a DSC, use that.</p>"),
            ("Is it private?", "<p>Yes. The PDF and your signature are processed inside your browser and never uploaded to any server, which matters when the document contains your address, salary or ID details.</p>")],
- faq=[("Do I need Adobe Acrobat to sign a PDF?", "No. A free browser tool like Unpass Sign PDF can place your signature on a PDF without Acrobat or any sign-up."),
+ faq=[("Do I need Adobe Acrobat to sign a PDF?", "No. A free browser tool like PDF Kitchen Sign PDF can place your signature on a PDF without Acrobat or any sign-up."),
       ("Can I sign on my phone?", "Yes. Open the tool in your phone browser and draw your signature with your finger."),
       ("Can I sign several pages?", "Yes. Tick 'Sign all pages' to place the signature in the same spot on every page.")]),
 
@@ -35,7 +35,7 @@ dict(
         ("Download", "Tap Sign & Download and share the signed PDF back")],
  tip="Turn your phone sideways (landscape) before drawing — the signature box gets wider and your signature looks smoother.",
  sections=[("Where do PDFs from WhatsApp or Gmail get saved?", "<p>On Android, open the attachment and use <i>Download</i> or <i>Save</i>; it lands in your <b>Downloads</b> folder. On iPhone, open the PDF, tap the share icon and choose <b>Save to Files</b>. After that, the file shows up when you tap Select PDF.</p>"),
-           ("Signing often? Use the app", "<p>If you sign documents regularly, the free <a href=\"https://play.google.com/store/apps/details?id=com.unpassapp.unpass\" rel=\"noopener\">Unpass Android app</a> remembers your signature, so you only draw it once.</p>")],
+           ("Signing often? Use the app", "<p>If you sign documents regularly, the free <a href=\"https://play.google.com/store/apps/details?id=com.unpassapp.unpass\" rel=\"noopener\">PDF Kitchen Android app</a> remembers your signature, so you only draw it once.</p>")],
  faq=[("Does it work on iPhone?", "Yes, the web tool works in Safari on iPhone and iPad."),
       ("Can I sign in blue ink?", "Yes, choose the blue colour dot before drawing."),
       ("Is there a watermark?", "No. The signed PDF has no watermark or branding.")]),
@@ -123,10 +123,10 @@ dict(
         ("Unlock & download", "You get a clean copy without restrictions"),
         ("Print the new copy", "Open it and print normally")],
  tip="Only remove protection from documents that belong to you or that you have permission to use.",
- sections=[("Two kinds of PDF protection", "<p>An <b>open password</b> stops anyone from viewing the file without it. A <b>permissions password</b> lets you view the file but blocks printing, copying or editing. Unpass needs you to know the open password, but you do not need the permissions password to make a printable copy of a file you can already open.</p>"),
+ sections=[("Two kinds of PDF protection", "<p>An <b>open password</b> stops anyone from viewing the file without it. A <b>permissions password</b> lets you view the file but blocks printing, copying or editing. PDF Kitchen needs you to know the open password, but you do not need the permissions password to make a printable copy of a file you can already open.</p>"),
            ("Common passwords for statements", "<p>Banks and services often use a mix of your name and date of birth, or your customer ID, as the password — check the email that came with the PDF.</p>")],
  faq=[("Why is Print greyed out in my PDF?", "The PDF has a permissions restriction that blocks printing."),
-      ("Can it crack an unknown password?", "No. You need the password to open the file; Unpass removes the protection after that."),
+      ("Can it crack an unknown password?", "No. You need the password to open the file; PDF Kitchen removes the protection after that."),
       ("Is my statement uploaded?", "No. Unlocking happens entirely in your browser.")]),
 
 dict(
@@ -253,7 +253,7 @@ dict(
            ("Quick comparison", "<p><b>PDF</b> keeps multiple pages, text and layout together; <b>JPG</b> is one image per file and is best for photos. Both can be compressed to small sizes.</p>")],
  faq=[("Does converting PDF to JPG reduce quality?", "Choose a higher quality setting to keep text sharp."),
       ("Which is smaller?", "For a single photo, JPG is usually smaller; for multi-page documents, a compressed PDF is."),
-      ("Can I convert back?", "Yes, JPG to PDF and PDF to JPG both work free on Unpass.")]),
+      ("Can I convert back?", "Yes, JPG to PDF and PDF to JPG both work free on PDF Kitchen.")]),
 
 dict(
  slug="how-to-make-scholarship-documents-pdf",
@@ -286,7 +286,7 @@ dict(
  tip="Keep an unprotected original in a safe place. If you forget the password, nobody can open the protected copy — not even us.",
  sections=[("How secure is it?", "<p>The file is encrypted with AES-128, the standard supported by Adobe Reader, Chrome, Edge, Safari and phone PDF apps. Anyone opening it is asked for the password first.</p>"),
            ("Remove the password later", "<p>Need an open copy again? Use <a href=\"unlock-pdf.html\">Unlock PDF</a> with the same password.</p>")],
- faq=[("Do I need Adobe Acrobat to add a password?", "No. Unpass Protect PDF adds a password free in your browser."),
+ faq=[("Do I need Adobe Acrobat to add a password?", "No. PDF Kitchen Protect PDF adds a password free in your browser."),
       ("Can I protect a PDF on my phone?", "Yes, it works in Chrome and Safari on Android and iPhone."),
       ("Will the PDF look different?", "No. Only a password is added; every page stays the same.")]),
 ]

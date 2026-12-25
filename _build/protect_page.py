@@ -8,9 +8,9 @@ FAQ = [
     ("What if I forget the password?", "It cannot be recovered — not even by us, because we never see your file or password. Keep the original unprotected copy somewhere safe."),
     ("How do I remove the password later?", "Use our Unlock PDF tool with the same password to save a copy without it."),
 ]
-TITLE = "Protect PDF — Add a Password to a PDF Online Free | Unpass"
+TITLE = "Protect PDF — Add a Password to a PDF Online Free | PDF Kitchen"
 DESC = "Password-protect a PDF free in your browser with AES encryption. No sign-up and no upload — your file never leaves your device."
-app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Protect PDF — Unpass",
+app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Protect PDF — PDF Kitchen",
        "url": DOMAIN + "/protect-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>'

@@ -1,10 +1,10 @@
 {
- "name": "Unpass \u2014 PDF & Photo Tools",
- "short_name": "Unpass",
+ "name": "PDF Kitchen \u2014 PDF & Photo Tools",
+ "short_name": "PDF Kitchen",
  "start_url": "/",
  "display": "standalone",
  "background_color": "#ffffff",
- "theme_color": "#0E9F8E",
+ "theme_color": "#4F46E5",
  "icons": [
   {
    "src": "assets/img/favicon-192.png",

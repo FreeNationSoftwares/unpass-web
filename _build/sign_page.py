@@ -8,10 +8,10 @@ FAQ = [
     ("Can I sign every page at once?", "Yes. For PDFs with more than one page, tick 'Sign all pages' to put the signature in the same spot on every page."),
     ("Is this a legal digital signature?", "It adds a visual electronic signature (an image of your signature), which is accepted for many everyday forms and agreements. It is not a certificate-based digital signature (DSC) used for things like tax filings."),
 ]
-TITLE = "Sign PDF Online Free — Add Your Signature to a PDF | Unpass"
+TITLE = "Sign PDF Online Free — Add Your Signature to a PDF | PDF Kitchen"
 DESC = "Sign a PDF free in your browser: draw your signature or upload a photo of it, drag it onto the page and download. No sign-up, nothing is uploaded."
 
-app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Sign PDF — Unpass",
+app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Sign PDF — PDF Kitchen",
        "url": DOMAIN + "/sign-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 

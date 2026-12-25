@@ -2,7 +2,7 @@
 The header/footer/head come from an existing page used as a template.
 Run from the repo root:  python3 _build/posts.py
 """
-import html, json, re
+import datetime, html, json, re
 
 DOMAIN = "https://unpasstools.com"
 TEMPLATE = "how-to-merge-pdf-files.html"
@@ -63,5 +63,5 @@ def add_to_sitemap(fnames):
     for f in fnames:
         loc = f"<loc>{DOMAIN}/{f}</loc>"
         if loc not in sm:
-            sm = sm.replace("</urlset>", f"<url>{loc}<changefreq>monthly</changefreq></url>\n</urlset>")
+            sm = sm.replace("</urlset>", f"<url>{loc}<lastmod>{datetime.date.today()}</lastmod><changefreq>monthly</changefreq></url>\n</urlset>")
     open("sitemap.xml", "w", encoding="utf-8").write(sm)

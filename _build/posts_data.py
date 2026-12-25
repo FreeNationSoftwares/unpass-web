@@ -297,3 +297,6 @@ POSTS += POSTS7
 
 from posts_data8 import POSTS8
 POSTS += POSTS8
+
+from posts_data9 import POSTS9
+POSTS += POSTS9

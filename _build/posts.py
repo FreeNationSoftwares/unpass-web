@@ -1,6 +1,7 @@
 """Generate blog posts from _build/posts_data.py, add them to blog.html and sitemap.xml.
+Only new posts are written; pages that already exist are left alone (add --all to rebuild them).
 Run from repo root:  python3 _build/posts.py"""
-import sys, html, re
+import os, sys, html, re
 sys.path.insert(0, "_build")
 from unp import *
 from posts_data import POSTS, DATE
@@ -66,7 +67,8 @@ def build(p):
     return f
 
 
-files = [build(p) for p in POSTS]
+todo = [p for p in POSTS if "--all" in sys.argv or not os.path.exists(p["slug"] + ".html")]
+files = [build(p) for p in todo]
 sitemap_files = [f for f in files if f not in HIDDEN]
 
 # newest posts at the top of blog.html
